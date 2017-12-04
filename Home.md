@@ -27,4 +27,8 @@ STS.iniの最終行に以下の2行を追加。
 3. SCMURLにgitを選択し、このプロジェクトのURLを入力し、完了
 https://github.com/dkntksh/SpringSample/
 
-
+# DBのサンプルのための環境構築
+1.mysqlをローカルにインストール(xamppでもOK)
+2.mysqlにsampledbを追加する
+3.src/main/resouces/sql/create_table_product.sqlを実行し、テーブル作成
+4.接続設定はsrc/main/resouces/jdbc_mysql.properiesと、src/main/app/config/PoolingDataSourceConfig.javaを確認して設定する。
